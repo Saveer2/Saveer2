@@ -1,9 +1,34 @@
-# About Me
+<div align="center">
 
-I am a Third-Year Electronics & Telecommunication Engineering student specializing in Artificial Intelligence and Machine Learning. I enjoy developing practical solutions that combine software, intelligent systems, and hardware.
+# Hi, I'm Saveer 👋
 
-I believe in learning by building — experimenting with new technologies, developing real-world projects, and continuously improving my problem-solving skills.
+### Building things that see, think and interact.
 
+**Computer Vision · Embedded Systems · Robotics · Unity**
+
+</div>
+
+---
+
+## The developer side of me
+
+<img align="right" src="assets/robot.gif" width="220" alt="Animated robot working at a laptop" />
+
+I'm a third-year Electronics & Telecommunication Engineering student
+specializing in Artificial Intelligence and Machine Learning.
+
+I enjoy bringing software and hardware together—from detecting road
+damage with computer vision to building ESP32-based robots.
+
+- 👁️ Exploring **computer vision and object detection**
+- 🔌 Building with **ESP32, sensors and microcontrollers**
+- 🤖 Experimenting with **robotics and wireless control**
+- 🎮 Creating interactive experiences with **Unity**
+- 📚 Learning through projects, experimentation and problem-solving
+
+<br clear="both" />
+
+---
 ## Areas of Interest
 
 - **Artificial Intelligence & Machine Learning:** Developing intelligent systems and exploring practical ML applications.
