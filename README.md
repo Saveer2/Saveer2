@@ -27,7 +27,7 @@ damage with computer vision to building ESP32-based robots.
 ---
 ## Areas of Interest
 
-<img align="right" src="assets/Building.gif" width="250" alt="A developer working on electronics and machine learning in a pixel-art room" />
+<img align="right" src="assets/building.gif" width="250" alt="A developer working on electronics and machine learning in a pixel-art room" />
 
 - **Artificial Intelligence & Machine Learning:** Developing intelligent systems and exploring practical ML applications.
 
