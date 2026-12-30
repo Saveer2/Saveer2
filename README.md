@@ -1,11 +1,7 @@
 <div align="center">
-
-# Hi, I'm Saveer 👋
-
-### Building things that see, think and interact.
-
-**Computer Vision · AI & ML· Embedded Systems · Robotics · Unity**
-
+  <img src="assets/saveer-profile-banner.gif"
+       width="100%"
+       alt="Hi, I'm Saveer — Building things that see, think and interact." />
 </div>
 
 ---
