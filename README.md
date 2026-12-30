@@ -31,12 +31,21 @@ damage with computer vision to building ESP32-based robots.
 ---
 ## Areas of Interest
 
+<img align="right" src="assets/minecraft_lab.gif" width="250" alt="A developer working on electronics and machine learning in a pixel-art room" />
+
 - **Artificial Intelligence & Machine Learning:** Developing intelligent systems and exploring practical ML applications.
+
 - **Computer Vision:** Image processing, object detection, recognition, and automated defect detection.
+
 - **Embedded Systems & IoT:** Microcontroller-based systems, sensor integration, and hardware-software interfacing.
+
 - **Robotics:** Exploring automation, control systems, and intelligent robotic applications.
+
 - **Software Development:** Building web applications, backend systems, and interactive dashboards.
+
 - **Creative Development:** Exploring Unity-based 2D/3D game development and video editing.
+
+<br clear="both" />
 
 ## Currently Exploring
 
