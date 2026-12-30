@@ -4,7 +4,7 @@
 
 ### Building things that see, think and interact.
 
-**Computer Vision · Embedded Systems · Robotics · Unity**
+**Computer Vision · AI & ML· Embedded Systems · Robotics · Unity**
 
 </div>
 
